@@ -38,10 +38,11 @@ Le projet `Zest.NET.Front` contient les dossiers suivants :
 
 | Dossier | Contenu |
 | -- | -- |
-| `` | - |
-| `` | - |
-| `` | - |
-| `` | - |
-| `` | - |
+| `Attributes` | Attributs (=~ Décorateurs) permettant de spécifier des pages disponibles uniquement pour Logged User ou Unlogged user |
+| `Client` | ZestClient permettant d'effectuer des requêtes HTTP sur l'[API développée en Django](https://zest.srvz-app.he-arc-ch) |
+| `Exceptions` | Exceptions lancées lors de mauvaises requêtes/réponses du client Zest |
+| `Interfaces` | Déclaration d'interfaces utilisées dans le projet |
+| `Models` | Tous les modèles utilisés à travers `Zest.NET` |
+| `Repositories` | Pattern Repositories pour chaque entité (modèle) déclaré. |
 
 ### Repository Pattern
