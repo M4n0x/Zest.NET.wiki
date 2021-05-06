@@ -53,6 +53,6 @@ En règle général, chaque table en base de données dispose d'un `Repository`.
 En suivant ce formalisme ci-dessus, chaque entité dans le projet dispose d'un Repository qui hérite de `GenericHttpRepository`.
 Celle-ci s'assimile à un Repository générique et contient de nombreuses méthodes permettant d'effectuer un *CRUD* sur le type spécifié.
 
-Ainsi, chaque Repository concret étend le Repository basique et spécifie le type de Modèle utilisé. Cette architecture permet de gérer simplement la récupération, création, mise à jour et suppression de données.
+Ainsi, chaque Repository concret étend le Repository basique et spécifie le type de Modèle utilisé. Cette architecture permet de gérer simplement la récupération, création, mise à jour et suppression de données pour chaque modèle à un seul endroit.
 ![Repository pattern](http://codingsight.com/wp-content/uploads/2017/09/layers.png)
 *Source: Codingsight*
