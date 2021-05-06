@@ -46,3 +46,13 @@ Le projet `Zest.NET.Front` contient les dossiers suivants :
 | `Repositories` | Pattern Repositories pour chaque entité (modèle) déclaré. |
 
 ### Repository Pattern
+
+Le pattern `Repository` fait la jonction entre la logique/affichage du produit et la base de données.
+En règle général, chaque table en base de données dispose d'un `Repository`.
+
+En suivant ce formalisme ci-dessus, chaque entité dans le projet dispose d'un Repository qui hérite de `GenericHttpRepository`.
+Celle-ci s'assimile à un Repository générique et contient de nombreuses méthodes permettant d'effectuer un *CRUD* sur le type spécifié.
+
+Ainsi, chaque Repository concret étend le Repository basique et spécifie le type de Modèle utilisé. Cette architecture permet de gérer simplement la récupération, création, mise à jour et suppression de données.
+![Repository pattern](http://codingsight.com/wp-content/uploads/2017/09/layers.png)
+*Source: Codingsight*
