@@ -20,7 +20,12 @@ Les composants son intégrable dans une page web à l'aide d'une balise. Certain
 
 
 ## Radzen dans Zest.NET
-Les composants Radzen employé dans Zest.NET sont les suivants :
+Les principaux composants Radzen employé dans ce projet sont les suivants :
  * Radzen Scheduler pour le calendrier
  * Radzen Button
  * Radzen Fieldset
+
+## Documentation
+Radzen met à disposition des utilisateurs une documentation en ligne très complète avec des exemples pour l'intégration de tous les composants. Cette documentation est accessible via ce lien: [Radzen Doc](https://blazor.radzen.com/)
+
+
