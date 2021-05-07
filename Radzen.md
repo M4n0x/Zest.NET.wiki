@@ -1,5 +1,5 @@
 # Présentation
-Radzen Blazor Components est une librairie de plus de 60 composants gratuits et open source utilisable dans des pages Blazors.
+Radzen Blazor Components est une librairie de plus de 60 composants gratuits et open source utilisable dans des pages web Blazor.
 
 Les composants sont implémentés en C# et utilise pleinement le framework Blazor.
 
